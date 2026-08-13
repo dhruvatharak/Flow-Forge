@@ -1,0 +1,12 @@
+{
+  "name": "flowforge-platform",
+  "version": "1.0.0",
+  "description": "FlowForge - Intelligent Low-Code Workflow Automation Platform",
+  "scripts": {
+    "start": "cd server && npm start",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "deploy": "cd client && npm run deploy"
+  }
+}

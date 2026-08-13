@@ -1,0 +1,20 @@
+{
+  "name": "flowforge-server",
+  "version": "1.0.0",
+  "description": "FlowForge - Intelligent Low-Code Workflow Automation Platform Backend API",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb-memory-server": "^10.0.0",
+    "mongoose": "^8.24.3"
+  }
+}
